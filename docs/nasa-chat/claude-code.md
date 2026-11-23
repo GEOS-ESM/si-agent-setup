@@ -16,6 +16,7 @@ claude doctor
 ## Configure
 
 1. Merge the `env` and `model` settings from the [NASA Chat Claude Code template](../../templates/nasa-chat/claude-code-settings.json.example) into `~/.claude/settings.json`.
+   If you previously configured `ANTHROPIC_DEFAULT_FABLE_MODEL` and its description, remove those entries from your local settings.
 2. Make `NASA_CHAT_API_KEY` available through your approved credential mechanism, then pass it to Claude Code in the terminal session where you launch it. Do not put a literal key in `settings.json`, a shell startup file, or command history:
 
    ```bash

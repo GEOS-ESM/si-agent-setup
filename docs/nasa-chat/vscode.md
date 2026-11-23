@@ -17,7 +17,7 @@ VS Code stores the key in local secret storage. It may add a local reference suc
 
 ## Model coverage and limits
 
-The template covers the OpenAI Chat Completions and Anthropic Messages interfaces. The OpenCode template also includes Grok and native Google Gemini providers; those are not configured by this VS Code template. Do not copy OpenCode provider blocks or Google's native API URL into this file.
+The template covers the OpenAI Chat Completions and Anthropic Messages interfaces. The OpenCode template also includes a native Google Gemini provider, which is not configured by this VS Code template. Do not copy OpenCode provider blocks or Google's native API URL into this file.
 
 Claude limits follow the OpenCode V2 context budgets, with output tokens reserved rather than counted as additional input. The existing GPT limits are conservative template values, not newly verified gateway maxima. Confirm limits with the service owner before raising them.
 

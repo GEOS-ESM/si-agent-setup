@@ -1,6 +1,6 @@
 # NASA Chat with OpenCode V2
 
-Use this guide only if you are authorized to use NASA Chat. It configures the Anthropic-compatible, OpenAI-compatible, xAI (Grok), and Google Gemini NASA Chat providers, but does not configure Mission Intelligence.
+Use this guide only if you are authorized to use NASA Chat. It configures the Anthropic-compatible, OpenAI-compatible, and Google Gemini NASA Chat providers, but does not configure Mission Intelligence.
 
 Before configuring OpenCode, [request NASA Chat access and create an API key](api-key.md).
 
@@ -29,6 +29,7 @@ Follow the [GitHub CLI setup guide](../clients/github-cli.md) to let the agent w
 ## Configure
 
 1. Merge the [NASA Chat OpenCode V2 template](../../templates/nasa-chat/opencode.jsonc.example) into `~/.config/opencode/opencode.jsonc`. Do not replace unrelated providers, plugins, or preferences.
+   If you previously configured `nasa_chat_grok`, remove that provider block from your local configuration.
 2. Configure credentials using one of the approved methods below.
 3. Start OpenCode and select an available NASA Chat model with `/models`. Select the NASA Chat provider, not a similarly named model from another provider. For example, `nasa_chat_anthropic/claude-sonnet-5-5-gov` selects the NASA Chat gateway.
 4. Run `opencode models` to check the available model IDs. Send a harmless prompt to the selected model to verify authentication; appearing in the list alone is not an end-to-end test.
@@ -37,7 +38,7 @@ Follow the [GitHub CLI setup guide](../clients/github-cli.md) to let the agent w
 
 Follow the [credential requirements](../../SECURITY.md#credential-handling) for your service and device. Never put a literal key in this template or commit credentials.
 
-- **`/connect`:** if local credential storage is approved, run `/connect` separately for each provider you use: `nasa_chat_anthropic`, `nasa_chat_openai`, and/or `nasa_chat_grok`. If you previously added `settings.apiKey` to those blocks, remove it first.
+- **`/connect`:** if local credential storage is approved, run `/connect` separately for each provider you use: `nasa_chat_anthropic` and/or `nasa_chat_openai`. If you previously added `settings.apiKey` to those blocks, remove it first.
 - **Environment alternative:** the template's provider `env` entries recognize `NASA_CHAT_API_KEY` without further config edits. Supply it through an approved mechanism to the **OpenCode server process**. For a terminal-only trial, launch `opencode --standalone` from an environment that already has it. A variable in a new terminal does not automatically update an existing background service; see the [environment instructions](https://opencode.ai/v2/docs/cli/providers#environment) for a managed service. Avoid typing literal keys into shell commands or history.
 - **Both:** for each provider, a saved `/connect` account takes precedence over its provider environment connection. To use the environment connection instead, remove the saved account with `/connect` or `opencode auth logout`.
 - **Google Gemini (`nasa_chat_google`):** supply `NASA_CHAT_API_KEY` to the server even when using `/connect`. The template sends it in the required `x-access-tokens` header as well as `apiKey`; `/connect` alone does not populate that header. If you also connect Gemini, use the same key in both places to avoid mismatched credentials. Omit the Google provider block if you do not intend to configure it.
