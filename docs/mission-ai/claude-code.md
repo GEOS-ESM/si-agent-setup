@@ -1,6 +1,6 @@
 # Mission Intelligence with Claude Code (unvalidated trial)
 
-Use this guide only if you are authorized to use NASA Mission Intelligence. It does not configure NASA Chat. If you need a Mission Intelligence API key, contact the SI Team.
+Use [NASA Chat](../nasa-chat/claude-code.md) first; use this guide only as a fallback after exhausting NASA Chat resources and if you are authorized to use NASA Mission Intelligence. It does not configure NASA Chat. If you need a Mission Intelligence API key, contact the SI Team.
 
 **Compatibility is unverified.** The repository contains a Claude Code template, but a working Chat Completions endpoint does not establish support for Claude Code. Before trying it, ask the service owner to confirm that this deployment supports Anthropic Messages at `/v1/messages`, including streaming and tool calls, and accepts these model IDs and gateway credentials. Otherwise use the [OpenCode](opencode.md) or [VS Code](vscode.md) guide.
 

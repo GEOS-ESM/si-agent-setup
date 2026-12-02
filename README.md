@@ -18,19 +18,18 @@ SI agent harnesses, including the clients documented in this repository, are not
 
 ```mermaid
 flowchart TD
-    A["Read security guidance and confirm authorization"] --> B["Choose an approved service"]
-    B --> C["NASA Chat"]
-    B --> D["Mission Intelligence"]
-    C --> E["Obtain service access and an API key"]
-    D --> E
-    E --> F["Choose a client and follow its guide"]
+    A["Read security guidance and confirm authorization"] --> B["1. Start with NASA Chat (first stop)"]
+    B --> C["Obtain a NASA Chat API key"]
+    C --> F["Choose a client and follow its guide"]
     F --> G["Configure credentials and select an approved model"]
     G --> H["Verify with a harmless prompt"]
+    H -. "2. Fallback only after exhausting NASA Chat resources" .-> D["Mission Intelligence (if authorized)"]
+    D --> E["Contact SI Team for Mission Intelligence key, then follow its client guide"]
     F -. "Optional: let the agent work with GitHub issues and PRs" .-> I["Set up GitHub CLI"]
 
     click A href "https://github.com/GEOS-ESM/si-agent-setup/blob/main/SECURITY.md" "Read security guidance"
-    click B href "https://github.com/GEOS-ESM/si-agent-setup#services" "Choose a service"
-    click C href "https://github.com/GEOS-ESM/si-agent-setup#nasa-chat" "NASA Chat guides"
+    click B href "https://github.com/GEOS-ESM/si-agent-setup#nasa-chat" "NASA Chat guides"
+    click C href "https://github.com/GEOS-ESM/si-agent-setup/blob/main/docs/nasa-chat/api-key.md" "Get a NASA Chat API key"
     click D href "https://github.com/GEOS-ESM/si-agent-setup#mission-intelligence" "Mission Intelligence guides"
     click F href "https://github.com/GEOS-ESM/si-agent-setup#services" "Choose a client guide"
     click I href "https://github.com/GEOS-ESM/si-agent-setup/blob/main/docs/clients/github-cli.md" "GitHub CLI setup"
@@ -40,17 +39,19 @@ Choose your service and client from the guides below. For GitHub issue and pull 
 
 ## Services
 
+Start with **NASA Chat** as your first stop. **Mission Intelligence** is a fallback for authorized users after exhausting NASA Chat resources.
+
 OpenCode and Visual Studio Code are the SI Team's primary clients for these services. The presence of a guide or template does not change the service or system restrictions above.
 
 ### NASA Chat
 
-First [get a NASA Chat API key](docs/nasa-chat/api-key.md). Start with [OpenCode](docs/nasa-chat/opencode.md) or [Visual Studio Code](docs/nasa-chat/vscode.md); CLI alternatives are [Claude Code](docs/nasa-chat/claude-code.md) and [Codex](docs/nasa-chat/codex.md).
+**Primary service — start here.** First [get a NASA Chat API key](docs/nasa-chat/api-key.md). Start with [OpenCode](docs/nasa-chat/opencode.md) or [Visual Studio Code](docs/nasa-chat/vscode.md); CLI alternatives are [Claude Code](docs/nasa-chat/claude-code.md) and [Codex](docs/nasa-chat/codex.md).
 
 <a id="mission-ai"></a>
 
 ### Mission Intelligence
 
-Mission AI Hub is being renamed Mission Intelligence Hub. Start with [OpenCode](docs/mission-ai/opencode.md) or [Visual Studio Code](docs/mission-ai/vscode.md). If you do not already have a Mission Intelligence API key, contact the SI Team for more information. [Codex](docs/mission-ai/codex.md) and [Claude Code](docs/mission-ai/claude-code.md) are **unvalidated trials**: confirm the required gateway interface with the service owner before using them.
+**Fallback service** after exhausting NASA Chat resources. Start with [OpenCode](docs/mission-ai/opencode.md) or [Visual Studio Code](docs/mission-ai/vscode.md). If you do not already have a Mission Intelligence API key, contact the SI Team for more information. [Codex](docs/mission-ai/codex.md) and [Claude Code](docs/mission-ai/claude-code.md) are **unvalidated trials**: confirm the required gateway interface with the service owner before using them.
 
 Existing `mission-ai` paths, `nasa_mission_ai` provider IDs, and `NASA_MISSION_AI_API_KEY` retain their names for compatibility.
 

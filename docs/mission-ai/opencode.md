@@ -1,6 +1,6 @@
 # Mission Intelligence with OpenCode V2
 
-Use this guide only if you are authorized to use NASA Mission Intelligence. It configures the Mission Intelligence LiteLLM provider only and does not configure NASA Chat. If you do not already have a Mission Intelligence API key, contact the SI Team for more information.
+Use [NASA Chat](../nasa-chat/opencode.md) first; use this guide only as a fallback after exhausting NASA Chat resources and if you are authorized to use NASA Mission Intelligence. It configures the Mission Intelligence LiteLLM provider only and does not configure NASA Chat. If you do not already have a Mission Intelligence API key, contact the SI Team for more information.
 
 ## Install
 
