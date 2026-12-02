@@ -11,7 +11,7 @@ Repository history is durable. Removing a secret from a later commit does not ma
 
 ## Credential handling
 
-Use the organization-approved credential mechanism. When a client supports environment-variable or file references, keep the secret outside the client configuration file. Do not put credential exports in a shell startup file unless the service owner has approved that approach and the file permissions are appropriate.
+Use the organization-approved credential mechanism. When a client supports environment-variable or file references, keep the secret outside the client configuration file. For file-based secrets (such as OpenCode `{file:...}` references), store keys in a `chmod 700` directory (for example, `~/.secrets`) with `chmod 600` file permissions. Do not put credential exports in a shell startup file unless the service owner has approved that approach and the file permissions are appropriate.
 
 Do not use an interactive client command that persists credentials locally unless it is approved for the service and device. OpenCode's `/connect` stores credentials in the server's local database; protect that database and its backups. Environment variables can also expose secrets through processes, diagnostics, or shell history. Use the provider-approved method for your device.
 
