@@ -4,7 +4,7 @@ Use this guide only if you are authorized to use NASA Chat.
 
 ## Request access
 
-1. Submit a NAMS request for **NASA Chat** (search for `"NASA Chat"`, ID `272250`):
+1. Submit a [NAMS](https://nams.nasa.gov/) request for **NASA Chat** (search for `"NASA Chat"`, ID `272250`):
    - **Select Access Roles:** `User`
    - **Business Justification:** briefly describe your intended use (for example, using NASA Chat / SI coding-agent tools to assist with software development)
 2. Wait for the request to be approved, then allow about 40 minutes for provisioning before accessing the NASA Chat page and creating an API key.
