@@ -16,7 +16,7 @@ claude doctor
 ## Configure
 
 1. Merge the `env` and `model` settings from the [NASA Chat Claude Code template](../../templates/nasa-chat/claude-code-settings.json.example) into `~/.claude/settings.json`.
-   If you previously configured `ANTHROPIC_DEFAULT_FABLE_MODEL` and its description, remove those entries from your local settings.
+   If you previously configured Fable 5.1, update its `ANTHROPIC_DEFAULT_FABLE_MODEL` entry to `claude-fable-5-2`.
 2. Make your [NASA Chat API key](api-key.md) available as `NASA_CHAT_API_KEY` through your approved credential mechanism, then pass it to Claude Code in the terminal session where you launch it. Do not put a literal key in `settings.json`, a shell startup file, or command history:
 
    ```bash
@@ -25,6 +25,7 @@ claude doctor
    ```
 
 3. Run `/status` to verify the configured base URL and environment-provided API key.
+4. To use Fable 5.2, run `/model fable`. Sonnet remains the template default.
 
 ## Gateway notes
 

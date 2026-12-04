@@ -21,9 +21,9 @@ The template uses the gateway's `/v1/chat/completions` interface for Claude, GPT
 
 GPT limits use gateway-reported input and output maxima. The OpenCode GPT context budgets sum those maxima, but the gateway inventory does not establish whether both can be used together; confirm combined limits with the service owner. Claude also reserves output within the OpenCode V2 total context budget.
 
-Mission Intelligence reports maximum input and output of 1,048,576 tokens each for Gemini 4 Carbon and Hydrogen, but that does not establish their combined context window or usable output limit. Both client templates provisionally use a 1,048,576-token context and cap output at 32,000; VS Code reserves that output from the input budget. Confirm the limits with the service owner before raising them.
+Mission Intelligence reports maximum input and output of 1,048,576 tokens each for Gemini 4 Neon, Carbon, and Hydrogen, but that does not establish their combined context window or usable output limit. Both client templates provisionally use a 1,048,576-token context and cap output at 32,000; VS Code reserves that output from the input budget. Confirm the limits with the service owner before raising them.
 
-A basic non-streaming Chat Completions tool-call round trip succeeded for both Carbon and Hydrogen, and an OpenCode test was reported successful. VS Code has not been tested for these models.
+A basic non-streaming Chat Completions tool-call round trip succeeded for Neon, Carbon, and Hydrogen. Neon also passed a live OpenCode prompt, and OpenCode tests were reported successful for Carbon and Hydrogen. VS Code has not been tested for these models.
 
 ## Troubleshooting
 

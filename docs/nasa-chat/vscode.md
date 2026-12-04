@@ -19,9 +19,11 @@ VS Code stores the key in local secret storage. It may add a local reference suc
 
 ## Model coverage and limits
 
-The template covers the OpenAI Chat Completions and Anthropic Messages interfaces. The OpenCode template also includes a native Google Gemini provider, which is not configured by this VS Code template. Do not copy OpenCode provider blocks or Google's native API URL into this file.
+The template covers the OpenAI Chat Completions and Anthropic Messages interfaces. Grok 4.7 appears under **NASA Chat (OpenAI)** because it uses the same Chat Completions endpoint and API key as GPT. The OpenCode template also includes a native Google Gemini provider, which is not configured by this VS Code template. Do not copy OpenCode provider blocks or Google's native API URL into this file.
 
-Claude limits follow the OpenCode V2 context budgets, with output tokens reserved rather than counted as additional input. The existing GPT limits are conservative template values, not newly verified gateway maxima. Confirm limits with the service owner before raising them.
+Claude Fable 5.2 is available under **NASA Chat (Anthropic)** and uses your NASA Chat API key.
+
+Claude and Grok limits follow the OpenCode V2 context budgets, with output tokens reserved rather than counted as additional input. The full Fable and Grok context windows have not been verified through NASA Chat. The existing GPT limits are conservative template values, not newly verified gateway maxima. Confirm limits with the service owner before raising them.
 
 ## Troubleshooting
 

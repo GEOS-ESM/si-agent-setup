@@ -15,6 +15,14 @@
         "baseURL": "https://api.asksage.ai.nasa.gov/server/anthropic/v1"
       },
       "models": {
+        "claude-fable-5-2": {
+          "name": "Claude Fable 5.2 (Demanding reasoning)",
+          "compatibility": {
+            "cacheFormat": "anthropic",
+            "supportsThinkingBlockBinding": false
+          },
+          "limit": {"context": 1000000, "output": 128000}
+        },
         // Ask Sage doesn't report limits, so set them explicitly (verified by probing).
         // Without them V2 assumes 200k context / 32k output and compacts far too early.
         "claude-opus-5-5-gov": {
@@ -56,6 +64,20 @@
         "gpt-5.6-luna-gov": { "name": "GPT-5.6 Luna Gov (Lightweight / Lower cost)" }
       }
     },
+    "nasa_chat_grok": {
+      "name": "NASA Chat (xAI)",
+      "env": ["NASA_CHAT_API_KEY"],
+      "package": "aisdk:@ai-sdk/openai-compatible",
+      "settings": {
+        "baseURL": "https://api.asksage.ai.nasa.gov/server/openai/v1"
+      },
+      "models": {
+        "aws-bedrock-grok-4-7-gov": {
+          "name": "Grok 4.7 Gov (Reasoning and coding)",
+          "limit": {"context": 524288, "output": 32768}
+        }
+      }
+    },
     "nasa_chat_google": {
       "name": "NASA Chat (Google Gemini)",
       "env": ["NASA_CHAT_API_KEY"],
@@ -70,8 +92,9 @@
         "x-access-tokens": "{env:NASA_CHAT_API_KEY}"
       },
       "models": {
-        "google-gemini-4-argon": { "name": "Gemini 4 Argon (Powerful / Moderate cost)" },
-        "google-gemini-3.8-flash": { "name": "Gemini 3.8 Flash (Versatile / Lower cost)" }
+        "google-gemini-4-neon": { "name": "Gemini 4 Neon (Powerful)" },
+        "google-gemini-4-carbon": { "name": "Gemini 4 Carbon (Powerful)" },
+        "google-gemini-4-hydrogen": { "name": "Gemini 4 Hydrogen (Versatile)" }
       }
     }
   }
