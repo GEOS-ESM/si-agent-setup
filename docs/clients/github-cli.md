@@ -12,7 +12,11 @@ module load other/gh
 
 For optional automatic loading in interactive shells, see [Loading modules on Discover](discover-modules.md).
 
-On a Mac, install it with `brew install gh`. Elsewhere, see the [GitHub CLI installation instructions](https://cli.github.com/).
+On a Mac, download the `macOS_universal.pkg` installer from the [latest GitHub CLI release](https://github.com/cli/cli/releases/latest) and run it. Alternatively, if you already use Homebrew, install with `brew install gh`. If `gh` is already installed through Homebrew, keep using that installation rather than installing a second copy.
+
+GitHub notes that its [macOS `.pkg` installers are unsigned](https://github.com/cli/cli/blob/trunk/docs/install_macos.md). If macOS or your organization blocks the installer, follow your organization's software installation policies rather than bypassing those controls.
+
+Elsewhere, see the [GitHub CLI installation instructions](https://cli.github.com/).
 
 ## Sign in
 

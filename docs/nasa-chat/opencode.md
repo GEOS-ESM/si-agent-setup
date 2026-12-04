@@ -14,11 +14,15 @@ module load other/opencode
 
 Check `opencode --version` after loading the module; these instructions require V2. For optional automatic loading in interactive shells, see [Loading modules on Discover](../clients/discover-modules.md).
 
-On a Mac, install OpenCode V2 with Homebrew:
+On a Mac, install OpenCode V2 with the official installer:
 
 ```bash
-brew install anomalyco/tap/opencode-v2
+curl -fsSL https://opencode.ai/v2/install | bash
 ```
+
+The installer may update your shell configuration to add OpenCode to `PATH`. Open a new terminal if needed, then check `opencode --version` to confirm V2 is installed. Follow your organization's software installation policies.
+
+If you already use Homebrew, you can instead install with `brew install anomalyco/tap/opencode-v2`. If OpenCode is already installed through Homebrew, keep using that installation rather than installing a second copy.
 
 Elsewhere, install OpenCode using the [OpenCode V2 documentation](https://opencode.ai/v2/docs).
 
