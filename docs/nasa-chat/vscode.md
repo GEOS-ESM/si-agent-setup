@@ -10,7 +10,7 @@ Before configuring Visual Studio Code, [request NASA Chat access and create an A
 2. Open `chatLanguageModels.json` from that view. If needed, use **Add Models → Custom Endpoint** to create a provider first. On macOS, the usual location is `~/Library/Application Support/Code/User/chatLanguageModels.json`; use the file opened by your active VS Code profile rather than assuming that path.
 3. Merge entries from the [NASA Chat VS Code template](../../templates/nasa-chat/chatLanguageModels.json.example) into the existing JSON array. Update existing NASA Chat groups rather than adding duplicates, and preserve any local `apiKey` secret references. These are VS Code settings, not OpenCode configuration.
 4. Run **Developer: Reload Window**.
-5. Return to **Chat: Manage Language Models**, choose each NASA Chat provider's settings, select **Update API Key**, and enter your NASA Chat key. Both the OpenAI and Anthropic groups need a configured key.
+5. Return to **Chat: Manage Language Models**, choose each NASA Chat provider's settings, select **Update API Key**, and enter your [NASA Chat API key](api-key.md). Both the OpenAI and Anthropic groups need a configured key.
 6. Open Chat and use its model picker to select a model from **NASA Chat (OpenAI)** or **NASA Chat (Anthropic)**. Choose the provider explicitly, not just a matching model name offered by GitHub Copilot or another service. Send a harmless prompt to verify access.
 
 VS Code stores the key in local secret storage. It may add a local reference such as `${input:chat.lm.secret.1234abcd}`; this is not the credential itself. Do not replace it with a literal key or commit it.
