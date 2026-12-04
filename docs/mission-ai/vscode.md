@@ -2,6 +2,8 @@
 
 Use [NASA Chat](../nasa-chat/vscode.md) first; use this guide only as a fallback after exhausting NASA Chat resources and if you are authorized to use NASA Mission Intelligence. The template configures the Mission Intelligence LiteLLM custom language model only and does not configure NASA Chat. If you do not already have a Mission Intelligence API key, contact the SI Team for more information.
 
+Update VS Code to the latest available version before continuing. On macOS, use **Code → Check for Updates**; on Windows, use **Help → Check for Updates**. On Linux, use your package manager if it manages your VS Code installation. If updates are managed by your organization, contact your IT administrator.
+
 ## Configure
 
 1. In VS Code, run **Chat: Manage Language Models** from the Command Palette.

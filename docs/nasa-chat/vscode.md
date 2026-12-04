@@ -4,6 +4,8 @@ Use this guide only if you are authorized to use NASA Chat. The template configu
 
 Before configuring Visual Studio Code, [request NASA Chat access and create an API key](api-key.md).
 
+Update VS Code to the latest available version before continuing. On macOS, use **Code → Check for Updates**; on Windows, use **Help → Check for Updates**. On Linux, use your package manager if it manages your VS Code installation. If updates are managed by your organization, contact your IT administrator.
+
 ## Configure
 
 1. In VS Code, run **Chat: Manage Language Models** from the Command Palette.
