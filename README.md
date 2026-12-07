@@ -45,7 +45,7 @@ OpenCode and Visual Studio Code are the SI Team's primary clients for these serv
 
 ### NASA Chat
 
-**Primary service — start here.** First [get a NASA Chat API key](docs/nasa-chat/api-key.md). Start with [OpenCode](docs/nasa-chat/opencode.md) or [Visual Studio Code](docs/nasa-chat/vscode.md); CLI alternatives are [Claude Code](docs/nasa-chat/claude-code.md) and [Codex](docs/nasa-chat/codex.md).
+**Primary service — start here.** First [get a NASA Chat API key](docs/nasa-chat/api-key.md). Start with [OpenCode](docs/nasa-chat/opencode.md) or [Visual Studio Code](docs/nasa-chat/vscode.md); other alternatives are [Claude Code](docs/nasa-chat/claude-code.md), [Claude Desktop](docs/nasa-chat/claude-desktop.md), and [Codex](docs/nasa-chat/codex.md).
 
 <a id="mission-ai"></a>
 
@@ -75,6 +75,7 @@ The NASA Chat and Mission Intelligence endpoint and model information here is fo
 | OpenCode V2 | [Template](templates/nasa-chat/opencode.jsonc.example) | [Template](templates/mission-ai/opencode.jsonc.example) |
 | VS Code | [Template](templates/nasa-chat/chatLanguageModels.json.example) | [Template](templates/mission-ai/chatLanguageModels.json.example) |
 | Claude Code | [Template](templates/nasa-chat/claude-code-settings.json.example) | [Unvalidated trial](templates/mission-ai/claude-code-settings.json.example) |
+| Claude Desktop | [Template](templates/nasa-chat/claude-desktop-3p.json.example) | — |
 | Codex | [Template](templates/nasa-chat/codex.config.toml.example) | [Unvalidated trial](templates/mission-ai/codex.config.toml.example) |
 
 Merge a template into the client configuration location documented in its guide; do not overwrite unrelated settings. For a fresh OpenCode installation, a chosen example can be copied to `~/.config/opencode/opencode.jsonc` after creating the directory. If `opencode.json` or `opencode.jsonc` already exists there, merge instead. The `.example` suffix is for this repository, not the installed filename. Keep credentials in the approved local secret store or environment; never put a secret in the copied configuration.
@@ -90,6 +91,8 @@ The OpenCode templates block the built-in `opencode`, `azure`, and `amazon-bedro
 - [GitHub CLI examples](https://cli.github.com/manual/examples)
 - [Claude Code settings](https://code.claude.com/docs/en/settings)
 - [Claude Code LLM gateways](https://code.claude.com/docs/en/llm-gateway)
+- [Claude Desktop on 3P: LLM gateway](https://claude.com/docs/third-party/claude-desktop/gateway)
+- [Claude Desktop on 3P: in-app configuration](https://claude.com/docs/third-party/claude-desktop/in-app-configuration)
 - [NASA Chat OpenCode integration reference](https://docs.asksage.ai/integrations/opencode/)
 - [NASA Chat Claude Code integration reference](https://docs.asksage.ai/integrations/claude-code/)
 - [Codex custom model providers](https://developers.openai.com/codex/config-file/config-advanced#custom-model-providers)
