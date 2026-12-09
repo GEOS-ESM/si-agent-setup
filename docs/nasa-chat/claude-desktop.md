@@ -1,5 +1,7 @@
 # NASA Chat with Claude Desktop
 
+> **Experimental / unvalidated.** This guide has only been tried on a single macOS machine for a basic connection test. Multi-turn Chat/Cowork/Code sessions (including extended thinking and tool use) have not yet been confirmed to work against Ask Sage — see the open items in [issue #1](https://github.com/GEOS-ESM/si-agent-setup/issues/1). Expect to troubleshoot.
+
 Use this guide only if you are authorized to use NASA Chat. Claude Desktop connects to NASA Chat's Anthropic-compatible gateway through its **Third-Party Inference (3P)** mode without signing into `claude.ai`. It does not configure Mission Intelligence.
 
 Before configuring Claude Desktop, [request NASA Chat access and create an API key](api-key.md) and review [Security](../../SECURITY.md). Confirm with the service owner that `Claude.app` and its non-inference traffic are approved for your device and data.
@@ -51,6 +53,7 @@ Alternatively, install Claude Desktop from Anthropic's installer (or use Anthrop
 - **Base URL:** use `https://api.asksage.ai.nasa.gov/server/anthropic` with no trailing `/v1`. Claude Desktop appends `/v1/messages`; adding `/v1` causes request errors.
 - **Other traffic:** third-party mode routes model inference through NASA Chat, but a standard `Claude.app` installation can still contact `downloads.claude.ai` for app updates, the embedded Claude Code binary, and the Cowork VM. Check [Security](../../SECURITY.md) and confirm network policy with the service owner.
 - **Multi-turn and thinking compatibility:** Claude Desktop disables experimental beta headers by default for gateway deployments, which helps with Ask Sage compatibility. Watch for `400` errors on multi-turn Chat, Cowork, or Code sessions if the gateway modifies thinking blocks or request fields, and report issues without sharing keys or unredacted logs.
+- **Unverified: `inferenceGatewayAutoModeServerChecks: false`.** The equivalent Claude Code CLI flag (`CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS`) turned out to disable auto mode's server-side safety checks entirely, with no compatibility benefit, once tested against this same Ask Sage gateway — see the template fix in `templates/nasa-chat/claude-code-settings.json.example`. This Desktop toggle may be carrying the same unnecessary tradeoff rather than a real requirement. Needs testing before being treated as a recommended default.
 - **3P mode limitations:** cloud environments, Remote Control, and the `claude.ai` connector directory are not available in third-party inference mode.
 
 ## References
