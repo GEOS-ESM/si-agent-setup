@@ -22,7 +22,7 @@ Alternatively, install Claude Desktop from Anthropic's installer (or use Anthrop
 2. From the macOS menu bar (or the application menu `☰` on Windows/Linux), select **Help → Troubleshooting → Enable Developer Mode**.
 3. Open **Developer → Configure Third-Party Inference…**.
 4. Either import the redacted template or fill in the fields manually:
-   - **Import template (recommended):** open the configuration picker at the top right, select **Import configuration…**, and choose a local copy of the [NASA Chat Claude Desktop 3P template](../../templates/nasa-chat/claude-desktop-3p.json.example).
+   - **Import template (recommended):** copy the [NASA Chat Claude Desktop 3P template](../../templates/nasa-chat/claude-desktop-3p.json.example) to a local `.json` file (Claude Desktop's file picker requires a `.json` extension, not `.json.example`), then open the configuration picker at the top right, select **Import configuration…**, and choose that file.
    - **Manual entry:** under **Connection**, set:
      - **Inference provider:** `Gateway`
      - **Gateway base URL:** `https://api.asksage.ai.nasa.gov/server/anthropic` (no trailing `/v1`)
