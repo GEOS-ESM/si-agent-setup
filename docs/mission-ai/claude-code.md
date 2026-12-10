@@ -7,7 +7,7 @@ Use [NASA Chat](../nasa-chat/claude-code.md) first; use this guide only as a fal
 ## Local trial
 
 1. Install Claude Code using its [setup documentation](https://code.claude.com/docs/en/setup). Check `claude --version` and `claude doctor`.
-2. Merge the `env` and `model` settings from the [Mission Intelligence trial template](../../templates/mission-ai/claude-code-settings.json.example) into your local `~/.claude/settings.json`, preserving unrelated settings. Do not combine its `ANTHROPIC_BASE_URL` with the NASA Chat template; the same setting selects one gateway at a time.
+2. Merge the `env` settings from the [Mission Intelligence trial template](../../templates/mission-ai/claude-code-settings.json.example) into your local `~/.claude/settings.json`, preserving unrelated settings (remove any top-level `"model"` copied from an older template so `ANTHROPIC_DEFAULT_MODEL` applies; requires Claude Code v2.1.236 or later). Do not combine its `ANTHROPIC_BASE_URL` with the NASA Chat template; the same setting selects one gateway at a time.
 3. Supply `NASA_MISSION_AI_API_KEY` through an approved credential mechanism. In the terminal where you launch Claude Code:
 
    ```bash

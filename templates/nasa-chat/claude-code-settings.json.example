@@ -1,6 +1,7 @@
 {
   "env": {
     "ANTHROPIC_BASE_URL": "https://api.asksage.ai.nasa.gov/server/anthropic",
+    "ANTHROPIC_DEFAULT_MODEL": "sonnet",
     "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-5-5-gov",
     "ANTHROPIC_DEFAULT_OPUS_MODEL_DESCRIPTION": "Third-tier complexity",
     "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-sonnet-5-5-gov",
@@ -12,6 +13,5 @@
     "CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING": "1",
     "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
     "DISABLE_TELEMETRY": "1"
-  },
-  "model": "sonnet"
+  }
 }
