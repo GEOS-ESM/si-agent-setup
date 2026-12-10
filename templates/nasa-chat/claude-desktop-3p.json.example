@@ -31,7 +31,6 @@
     }
   ],
   "defaultModelEffort": "medium",
-  "inferenceGatewayAutoModeServerChecks": false,
   "skipWebFetchPreflight": true,
   "disableEssentialTelemetry": true,
   "disableNonessentialTelemetry": true
